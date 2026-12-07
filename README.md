@@ -2,7 +2,7 @@
 
 Personal portfolio for **Wazeema Amir**, Graphic Designer & Full-Stack Web Developer based in Karachi, Pakistan. It showcases graphic design work and web development projects, and includes a working contact form that stores messages in a database.
 
-**Live site:** https://my-portfolio-ssef.vercel.app/
+**Live site:**(https://my-portfolio-sigma-steel-75.vercel.app/)
 
 ---
 
